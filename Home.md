@@ -1,5 +1,7 @@
 #!/bin/bash
 
+
+#!/bin/bash
 # Install docker on Ubuntu
 sudo apt-get update
    sudo apt-get install \
